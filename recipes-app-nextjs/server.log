@@ -1,0 +1,12 @@
+
+> test-app-1@0.1.0 dev /Users/jherr/projects/cta/empty-dir/pages-converter/test-app-1
+> next dev
+
+ ⚠ Port 3000 is in use by process 56901, using available port 3004 instead.
+   ▲ Next.js 15.5.4
+   - Local:        http://localhost:3004
+   - Network:      http://192.168.1.93:3004
+
+ ✓ Starting...
+ ✓ Ready in 917ms
+[?25h

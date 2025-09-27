@@ -1,0 +1,13 @@
+{
+  "projectName": "recipes-app-tanstack",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "pnpm",
+  "mode": "file-router",
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "start"
+  ]
+}
